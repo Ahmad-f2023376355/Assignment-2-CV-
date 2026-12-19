@@ -34,7 +34,7 @@ https://drive.google.com/file/d/1v1VQ-yV7JNjVgY_IERVC24YYxYEI7a-i/view?usp=drive
 Last checkpoint (last.pt):
 https://drive.google.com/file/d/1dkPIk0GPhpsjp-klM1SmngfMQ9iRmaoJ/view?usp=drive_link
 
-Make sure the Google Drive sharing permission is set to "Anyone with the link - Viewer" so the evaluator can access the files.
+
 
 PROJECT CONTENTS
 - Technical report: Word document in the main project folder
